@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(240, 216, 82);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 30px;   
+    width: 400px;
+    border: 2px solid black;
+    box-shadow: 10px 10px 0px black;
+    overflow: hidden;
+}
+
+.resaltar {
+    font-weight: bold;
+}
+
+.resaltar.cubo{
+background-color: rgb(240, 216, 82);
+display: inline-block;
+padding: 5px;
+border-radius: 5px;
+margin:15px 0px;
+}
+
+h2 {
+    margin: 20px 0px;
+}
+
+.creador {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+h2:hover {
+    color: gold;
+    -webkit-text-stroke: 1px rgb(0, 0, 0);
+}
+
+.avatar{
+    width: 50px;
+    height: 50px;
+}
+
+.fond {
+    border-radius: 13px;
+}
